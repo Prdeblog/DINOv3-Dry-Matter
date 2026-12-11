@@ -37,7 +37,7 @@ Install a CUDA-compatible `torch`/`torchvision` build for GPU training. Plotting
 
    Each UTF-8 CSV must contain the columns `Image Name,Grass Dried,Clover Dried,Weeds Dried` (percentages in `[0, 100]` or fractions in `[0, 1]`; leave missing entries blank). To use a different data directory, update `data.root` in `configs/paper.yaml` or pass `--data-root`.
 
-2. **DINOv3 Backbone**: Place the local DINOv3 weights (`config.json`, `model.safetensors`, etc.) in `program/checkpoints/dinov3/` (or point `model.backbone_name` in `configs/paper.yaml` to your local directory).
+2. **DINOv3 Backbone**: Download the pretrained DINOv3 ViT-L/16 weights from Hugging Face ([`facebook/dinov3-vitl16-pretrain-lvd1689m`](https://huggingface.co/facebook/dinov3-vitl16-pretrain-lvd1689m)) and place the model files (`config.json`, `model.safetensors`, `preprocessor_config.json`) in `program/checkpoints/dinov3/` (or set `model.backbone_name: facebook/dinov3-vitl16-pretrain-lvd1689m` and `model.local_files_only: false` in `configs/paper.yaml` to load directly from Hugging Face).
 
 ## 3. Quick Start
 
