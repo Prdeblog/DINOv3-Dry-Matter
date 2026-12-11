@@ -1,0 +1,40 @@
+{
+  "model": "mobilenet_v3_large",
+  "seed": 5,
+  "train_source": "phone",
+  "validation_source": "phone",
+  "epoch": 28,
+  "checkpoint": "outputs\\baselines\\mobilenet_v3_large\\seed_5\\phone\\best_biomass.pt",
+  "checkpoint_sha256": "fb64120689681256ff314e1c36846b2e4ab20efad8d0f18de3099c5286394dac",
+  "selection_metric": "train_eval_mae_percent",
+  "selection_train_mae": 7.774166266123454,
+  "n_validation": 107,
+  "manifest_sha256": "6e8d0d372c9d57e5afba66da4f40354d006c3e9748638246760e723ebd9d70dc",
+  "prediction_sha256": "b788e9250f323998eb0a775f503abcf8933c4bfcb3d0b3efc5f256f86bb880bb",
+  "metrics": {
+    "grass": {
+      "mae_percent": 12.559504508972168,
+      "rmse_percent": 13.66646671295166,
+      "r2": -0.8890244819004176,
+      "mape_percent": 13.908961415290833
+    },
+    "clover": {
+      "mae_percent": 12.009589195251465,
+      "rmse_percent": 12.687345504760742,
+      "r2": -1.223670989806581,
+      "mape_percent": 6816.503143310547
+    },
+    "weeds": {
+      "mae_percent": 2.575725793838501,
+      "rmse_percent": 3.6375913619995117,
+      "r2": -9.673106878782534e-05,
+      "mape_percent": 1010.3719711303711
+    },
+    "mean": {
+      "mae_percent": 9.048273166020712,
+      "rmse_percent": 9.997134526570639,
+      "r2": -0.7042640675919287,
+      "mape_percent": 2613.5946919520698
+    }
+  }
+}

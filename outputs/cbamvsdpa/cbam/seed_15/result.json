@@ -1,0 +1,43 @@
+{
+  "variant": "cbam",
+  "seed": 15,
+  "epochs": 100,
+  "attention_module": "Standard CBAM",
+  "use_mscale": false,
+  "feature_layers": [
+    8,
+    16,
+    24
+  ],
+  "trainable_params": 1318768,
+  "best_epoch": 98,
+  "selection_train_mae": 1.0311028162638347,
+  "n_train": 418,
+  "n_val": 107,
+  "validation": {
+    "grass": {
+      "mae_percent": 1.6997406482696533,
+      "rmse_percent": 2.5767335891723633,
+      "r2": 0.9328471971741364,
+      "mape_percent": 2.060040272772312
+    },
+    "clover": {
+      "mae_percent": 1.0451446771621704,
+      "rmse_percent": 1.8004690408706665,
+      "r2": 0.9552183307242434,
+      "mape_percent": 300.9566307067871
+    },
+    "weeds": {
+      "mae_percent": 1.4959832429885864,
+      "rmse_percent": 2.373746871948242,
+      "r2": 0.5741242075341397,
+      "mape_percent": 248.44026565551758
+    },
+    "mean": {
+      "mae_percent": 1.4136228561401367,
+      "rmse_percent": 2.2503165006637573,
+      "r2": 0.8207299118108399,
+      "mape_percent": 183.818978878359
+    }
+  }
+}

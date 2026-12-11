@@ -1,0 +1,43 @@
+{
+  "variant": "dpa",
+  "seed": 15,
+  "epochs": 100,
+  "attention_module": "Proposed DPA",
+  "use_mscale": false,
+  "feature_layers": [
+    8,
+    16,
+    24
+  ],
+  "trainable_params": 1318570,
+  "best_epoch": 100,
+  "selection_train_mae": 0.9635219573974609,
+  "n_train": 418,
+  "n_val": 107,
+  "validation": {
+    "grass": {
+      "mae_percent": 1.6824612617492676,
+      "rmse_percent": 2.6230385303497314,
+      "r2": 0.930411995046085,
+      "mape_percent": 2.0472614094614983
+    },
+    "clover": {
+      "mae_percent": 1.0443938970565796,
+      "rmse_percent": 1.786950707435608,
+      "r2": 0.9558882783185133,
+      "mape_percent": 311.27851009368896
+    },
+    "weeds": {
+      "mae_percent": 1.51356041431427,
+      "rmse_percent": 2.3734235763549805,
+      "r2": 0.5742401742969656,
+      "mape_percent": 258.9305639266968
+    },
+    "mean": {
+      "mae_percent": 1.4134718577067058,
+      "rmse_percent": 2.26113760471344,
+      "r2": 0.8201801492205213,
+      "mape_percent": 190.75211180994907
+    }
+  }
+}

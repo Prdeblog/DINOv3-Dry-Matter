@@ -1,0 +1,34 @@
+# Paths are relative to the program directory.
+experiment:
+  seed: 5
+  seeds: [5, 10, 15]
+  output_dir: outputs/ablation/{variant}/seed_{seed}/{source}
+
+data:
+  root: data
+  source: camera
+  sources: [camera]
+  image_size: 512
+  num_workers: 0
+
+model:
+  architecture: frozen_dinov3_vitl16_mscale_dpa
+  backbone_name: checkpoints/dinov3
+  feature_layers: [8, 16, 24]
+  pretrained_backbone: true
+  local_files_only: true
+  hidden_channels: 512
+  dropout: 0.3
+
+training:
+  device: auto
+  epochs: 100
+  batch_size: 8
+  learning_rate: 0.0003
+  weight_decay: 0.0001
+
+ablation:
+  variants:
+    baseline: {use_mscale: false, use_dpa: false}
+    mscale: {use_mscale: true, use_dpa: false}
+    dpa: {use_mscale: false, use_dpa: true}

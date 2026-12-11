@@ -1,0 +1,40 @@
+{
+  "model": "Proposed",
+  "seed": 5,
+  "train_source": "camera",
+  "validation_source": "phone",
+  "epoch": 98,
+  "checkpoint": "outputs\\biomass_run\\seed_5\\camera\\best_biomass.pt",
+  "checkpoint_sha256": "dc674f56ee098382aa01c15492b889f3c8d7ee2046d51ea655243a85db9be277",
+  "selection_metric": "train_eval_mae_percent",
+  "selection_train_mae": 0.9781828125317892,
+  "n_validation": 107,
+  "manifest_sha256": "6e8d0d372c9d57e5afba66da4f40354d006c3e9748638246760e723ebd9d70dc",
+  "prediction_sha256": "651cd42ea179b1c543340a571b55189eed28892acf9617f61f1844843bda1089",
+  "metrics": {
+    "grass": {
+      "mae_percent": 1.969943642616272,
+      "rmse_percent": 2.8816306591033936,
+      "r2": 0.9160150173579713,
+      "mape_percent": 2.3699043318629265
+    },
+    "clover": {
+      "mae_percent": 1.187273621559143,
+      "rmse_percent": 1.8154042959213257,
+      "r2": 0.95447231032694,
+      "mape_percent": 475.12784004211426
+    },
+    "weeds": {
+      "mae_percent": 1.715726375579834,
+      "rmse_percent": 2.751298189163208,
+      "r2": 0.427876830930196,
+      "mape_percent": 250.46875476837158
+    },
+    "mean": {
+      "mae_percent": 1.624314546585083,
+      "rmse_percent": 2.482777714729309,
+      "r2": 0.7661213862050359,
+      "mape_percent": 242.65549971411625
+    }
+  }
+}

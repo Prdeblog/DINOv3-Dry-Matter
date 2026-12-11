@@ -1,0 +1,33 @@
+experiment:
+  seed: 5
+  output_dir: outputs/loss_kenels/seed_5
+
+data:
+  root: data
+  source: camera
+  image_size: 512
+  num_workers: 0
+
+model:
+  backbone_name: checkpoints/dinov3
+  feature_layers: [8, 16, 24]
+  pretrained_backbone: true
+  local_files_only: true
+  hidden_channels: 512
+  dropout: 0.3
+
+training:
+  device: cuda:0
+  epochs: 100
+  batch_size: 8
+  learning_rate: 0.0003
+  weight_decay: 0.0001
+  save_every: 5
+  smooth_l1_beta: 0.1
+
+variants:
+  dpa32: {dpa_width: 32, mscale_kernels: [3, 5], loss: mse}
+  kernels33: {dpa_width: 64, mscale_kernels: [3, 3], loss: mse}
+  kernels37: {dpa_width: 64, mscale_kernels: [3, 7], loss: mse}
+  dpa128: {dpa_width: 128, mscale_kernels: [3, 5], loss: mse}
+  smooth_l1: {dpa_width: 64, mscale_kernels: [3, 5], loss: smooth_l1}

@@ -1,0 +1,34 @@
+{
+  "model": "DINOv3 + Mscale",
+  "seed": 10,
+  "train_source": "camera",
+  "validation_source": "camera",
+  "selection_train_mae": 1.173621932665507,
+  "n_validation": 107,
+  "metrics": {
+    "grass": {
+      "mae_percent": 1.7168344259262085,
+      "rmse_percent": 2.6145527362823486,
+      "r2": 0.9308615154581104,
+      "mape_percent": 2.080431766808033
+    },
+    "clover": {
+      "mae_percent": 1.1131978034973145,
+      "rmse_percent": 1.8703536987304688,
+      "r2": 0.9516744837399566,
+      "mape_percent": 378.31873893737793
+    },
+    "weeds": {
+      "mae_percent": 1.4757087230682373,
+      "rmse_percent": 2.3663482666015625,
+      "r2": 0.5767748914354269,
+      "mape_percent": 248.46436977386475
+    },
+    "mean": {
+      "mae_percent": 1.4352469841639202,
+      "rmse_percent": 2.2837515672047934,
+      "r2": 0.8197702968778312,
+      "mape_percent": 209.62118015935025
+    }
+  }
+}

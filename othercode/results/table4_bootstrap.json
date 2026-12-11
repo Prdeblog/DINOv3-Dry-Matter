@@ -1,0 +1,74 @@
+{
+  "seed": 5,
+  "n_quadrats": 107,
+  "n_plots": 20,
+  "replicates": 10000,
+  "bootstrap_seed": 20261201,
+  "method": "paired plot-cluster bootstrap; image-weighted percentile 95% CI",
+  "models": {
+    "VGG16": {
+      "mae": 7.229127102608435,
+      "rmse": 9.755618057094667,
+      "mae_ci": [
+        5.947274506051985,
+        8.483228795275636
+      ],
+      "rmse_ci": [
+        8.286294517515953,
+        11.09870487150676
+      ],
+      "checkpoint": "outputs\\baselines\\vgg16\\seed_5\\phone\\best_biomass.pt",
+      "checkpoint_sha256": "6cdcc966a35894e6ecd1aa03de683407f8fb94d987087ae9cb7c3d10e68fd6b2",
+      "prediction_sha256": "ef9a40593a75d2db11c8c0471c4a7d46dbc6430e5c18fd40d46a4f520ff4a222",
+      "best_epoch": 98
+    },
+    "RegNetY-400MF": {
+      "mae": 7.254924271845279,
+      "rmse": 10.137397462316551,
+      "mae_ci": [
+        5.813599458779209,
+        8.805917837687778
+      ],
+      "rmse_ci": [
+        8.102747493607012,
+        12.040507969577467
+      ],
+      "checkpoint": "outputs\\baselines\\regnet_y_400mf\\seed_5\\phone\\best_biomass.pt",
+      "checkpoint_sha256": "0bbcd88ed1ba036936f47f95b934d24e973a07e6bd55f111c496466ac29d7070",
+      "prediction_sha256": "48da4ac5801a738303664618c05d04f0899e7774b788f04ec83dccc976c41129",
+      "best_epoch": 86
+    },
+    "MobileNetV3-Large": {
+      "mae": 9.04827341030134,
+      "rmse": 9.997134557584813,
+      "mae_ci": [
+        8.53883487968812,
+        9.525034124486105
+      ],
+      "rmse_ci": [
+        9.4682687262125,
+        10.502065702335884
+      ],
+      "checkpoint": "outputs\\baselines\\mobilenet_v3_large\\seed_5\\phone\\best_biomass.pt",
+      "checkpoint_sha256": "fb64120689681256ff314e1c36846b2e4ab20efad8d0f18de3099c5286394dac",
+      "prediction_sha256": "b788e9250f323998eb0a775f503abcf8933c4bfcb3d0b3efc5f256f86bb880bb",
+      "best_epoch": 28
+    },
+    "Proposed": {
+      "mae": 2.363266852650083,
+      "rmse": 3.4543400716310715,
+      "mae_ci": [
+        1.9383418501295984,
+        2.8323146360496096
+      ],
+      "rmse_ci": [
+        2.7101459300887236,
+        4.16232050419461
+      ],
+      "checkpoint": "outputs\\biomass_run\\seed_5\\phone\\best_biomass.pt",
+      "checkpoint_sha256": "901712b08ecbe4ed40f42957ab29431d30889dab05c0576ed7d6056925bab3da",
+      "prediction_sha256": "971cc8794aa3d32c8c6a105840d8223dabb9c1c3d30349a3ee9738bdef0701fe",
+      "best_epoch": 82
+    }
+  }
+}

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="604.8000000000001pt" height="486.0pt" viewBox="0 0 604.8000000000001 486.0">
+<rect width="100%" height="100%" fill="white"/>
+<rect x="75.600" y="65.505" width="110.547" height="88.438" fill="none" stroke="#2c7bb6" stroke-width="1.2"/>
+<text x="77.600" y="75.505" font-family="Arial, sans-serif" font-size="8" fill="#2c7bb6">a</text>
+<rect x="194.991" y="65.505" width="110.547" height="88.438" fill="none" stroke="#2c7bb6" stroke-width="1.2"/>
+<text x="196.991" y="75.505" font-family="Arial, sans-serif" font-size="8" fill="#2c7bb6">b</text>
+<rect x="314.382" y="65.505" width="110.547" height="88.438" fill="none" stroke="#2c7bb6" stroke-width="1.2"/>
+<text x="316.382" y="75.505" font-family="Arial, sans-serif" font-size="8" fill="#2c7bb6">c</text>
+<rect x="433.773" y="65.505" width="110.547" height="88.438" fill="none" stroke="#2c7bb6" stroke-width="1.2"/>
+<text x="435.773" y="75.505" font-family="Arial, sans-serif" font-size="8" fill="#2c7bb6">d</text>
+<rect x="75.600" y="201.211" width="110.547" height="88.438" fill="none" stroke="#2c7bb6" stroke-width="1.2"/>
+<text x="77.600" y="211.211" font-family="Arial, sans-serif" font-size="8" fill="#2c7bb6">e</text>
+<rect x="194.991" y="201.211" width="110.547" height="88.438" fill="none" stroke="#2c7bb6" stroke-width="1.2"/>
+<text x="196.991" y="211.211" font-family="Arial, sans-serif" font-size="8" fill="#2c7bb6">f</text>
+<rect x="314.382" y="201.211" width="110.547" height="88.438" fill="none" stroke="#2c7bb6" stroke-width="1.2"/>
+<text x="316.382" y="211.211" font-family="Arial, sans-serif" font-size="8" fill="#2c7bb6">g</text>
+<rect x="433.773" y="201.211" width="110.547" height="88.438" fill="none" stroke="#2c7bb6" stroke-width="1.2"/>
+<text x="435.773" y="211.211" font-family="Arial, sans-serif" font-size="8" fill="#2c7bb6">h</text>
+<rect x="75.600" y="336.917" width="110.547" height="88.438" fill="none" stroke="#2c7bb6" stroke-width="1.2"/>
+<text x="77.600" y="346.917" font-family="Arial, sans-serif" font-size="8" fill="#2c7bb6">i</text>
+<rect x="194.991" y="336.917" width="110.547" height="88.438" fill="none" stroke="#2c7bb6" stroke-width="1.2"/>
+<text x="196.991" y="346.917" font-family="Arial, sans-serif" font-size="8" fill="#2c7bb6">j</text>
+<rect x="314.382" y="336.917" width="110.547" height="88.438" fill="none" stroke="#2c7bb6" stroke-width="1.2"/>
+<text x="316.382" y="346.917" font-family="Arial, sans-serif" font-size="8" fill="#2c7bb6">k</text>
+<rect x="433.773" y="336.917" width="110.547" height="88.438" fill="none" stroke="#2c7bb6" stroke-width="1.2"/>
+<text x="435.773" y="346.917" font-family="Arial, sans-serif" font-size="8" fill="#2c7bb6">l</text>
+<text x="4" y="481.000" font-family="Arial, sans-serif" font-size="7" fill="#333">PASS: 0 fail, 0 warn</text>
+</svg>

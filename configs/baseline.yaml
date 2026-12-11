@@ -1,0 +1,28 @@
+# Set model.architecture to any one of the eight values listed below.
+experiment:
+  seed: 5
+  seeds: [5, 10, 15]
+  output_dir: outputs/baselines/{architecture}/seed_{seed}/{source}
+
+data:
+  root: data
+  source: camera
+  sources: [camera, phone]
+  image_size: 512
+  num_workers: 0
+
+model:
+  # vgg16, resnet50, densenet121, efficientnet_b0,
+  # mobilenet_v3_large, convnext_tiny, regnet_y_400mf, swin_t
+  architecture: swin_t
+  pretrained_backbone: true
+  freeze_backbone: false
+  hidden_channels: 512
+  dropout: 0.3
+
+training:
+  device: auto # auto, cpu, cuda:0, cuda:1, ...
+  epochs: 100
+  batch_size: 8
+  learning_rate: 0.0003
+  weight_decay: 0.0001

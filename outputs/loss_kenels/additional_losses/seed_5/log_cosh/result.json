@@ -1,0 +1,58 @@
+{
+  "variant": "log_cosh",
+  "seed": 5,
+  "epochs": 100,
+  "settings": {
+    "dpa_width": 64,
+    "mscale_kernels": [
+      3,
+      5
+    ],
+    "loss": "log_cosh"
+  },
+  "trainable_params": 32945834,
+  "best_epoch": 95,
+  "selection_train_mae": 0.9264251391092936,
+  "n_train": 418,
+  "n_val": 107,
+  "validation": {
+    "grass": {
+      "mae_percent": 1.7968939542770386,
+      "rmse_percent": 2.61114239692688,
+      "r2": 0.9310417701220687,
+      "mape_percent": 2.1543309092521667
+    },
+    "clover": {
+      "mae_percent": 1.093278169631958,
+      "rmse_percent": 1.9839513301849365,
+      "r2": 0.9456260345843498,
+      "mape_percent": 283.0883979797363
+    },
+    "weeds": {
+      "mae_percent": 1.5324342250823975,
+      "rmse_percent": 2.3697683811187744,
+      "r2": 0.5755505697712568,
+      "mape_percent": 279.3520450592041
+    },
+    "mean": {
+      "mae_percent": 1.4742021163304646,
+      "rmse_percent": 2.3216207027435303,
+      "r2": 0.8174061248258918,
+      "mape_percent": 188.19825798273087
+    }
+  },
+  "provenance": {
+    "config_sha256": "e664291cb71f7746b69376208e198e55b528e4d9372eb699bbbc27a379fd8d0a",
+    "runner_sha256": "c288746239efa172dfe961ea7b6c55e53f95165c38e207578a34ea6509a6a9fd",
+    "backbone_sha256": "dcb2e45127cccbf1601e5f42fef165eea275c8e5213197e8dcf3f48822718179",
+    "train_csv_sha256": "1b2643e0b8e28b06d38c30f2526a20c3b7b35d4fdb24007705fa00b2deb41331",
+    "val_csv_sha256": "3ba7dcd60a830894c62a024ff0f166ffb8b80d1275764b95534d4348641046e5",
+    "model_sha256": "5528298ac88820d38c47944eeb70e64c792fc7fd726c5df7b5a4a7bd98aec299",
+    "variant_sha256": "9b5f05e1258ba483cc124598a16eb194e6edd3a8f32f6905923ad43a5d1c0dc8",
+    "mscale_sha256": "a8644447eb3dcc06392b10e18033d6846984384de521cdc6f2f256f59351f14f",
+    "dpa_sha256": "827dab57d3123a14ffe4d3ab9bf87df4539842194f37b4e24417d35cad15a9e9",
+    "data_sha256": "8f6de945f03ed7c52996aac64a97bcb83cf265698508bf663b4371d18c66948b",
+    "torch": "2.5.1+cu118",
+    "device": "cuda:0"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "variant": "kernels37",
+  "seed": 5,
+  "epochs": 100,
+  "settings": {
+    "dpa_width": 64,
+    "mscale_kernels": [
+      3,
+      7
+    ],
+    "loss": "mse"
+  },
+  "smooth_l1_beta": null,
+  "trainable_params": 33044138,
+  "best_epoch": 100,
+  "selection_train_mae": 0.9497038324673971,
+  "n_train": 418,
+  "n_val": 107,
+  "validation": {
+    "grass": {
+      "mae_percent": 1.7338436841964722,
+      "rmse_percent": 2.582970380783081,
+      "r2": 0.9325217316910278,
+      "mape_percent": 2.0887237042188644
+    },
+    "clover": {
+      "mae_percent": 1.0509803295135498,
+      "rmse_percent": 1.9117625951766968,
+      "r2": 0.9495109899589479,
+      "mape_percent": 278.1561613082886
+    },
+    "weeds": {
+      "mae_percent": 1.5217496156692505,
+      "rmse_percent": 2.3461086750030518,
+      "r2": 0.5839836453971642,
+      "mape_percent": 278.8163661956787
+    },
+    "mean": {
+      "mae_percent": 1.435524543126424,
+      "rmse_percent": 2.2802805503209433,
+      "r2": 0.82200545568238,
+      "mape_percent": 186.3537504027287
+    }
+  },
+  "provenance": {
+    "config_sha256": "0d188e3c9b778ee2def86783dc7c75c730150494fb6dc15bf4afb18f9aec208e",
+    "runner_sha256": "0456a27f25c21483f6f72b1be7a0f8b2edb357aee16a098314f5dd4193fa2442",
+    "backbone_sha256": "dcb2e45127cccbf1601e5f42fef165eea275c8e5213197e8dcf3f48822718179",
+    "train_csv_sha256": "1b2643e0b8e28b06d38c30f2526a20c3b7b35d4fdb24007705fa00b2deb41331",
+    "val_csv_sha256": "3ba7dcd60a830894c62a024ff0f166ffb8b80d1275764b95534d4348641046e5",
+    "model_sha256": "5528298ac88820d38c47944eeb70e64c792fc7fd726c5df7b5a4a7bd98aec299",
+    "variant_sha256": "9b5f05e1258ba483cc124598a16eb194e6edd3a8f32f6905923ad43a5d1c0dc8",
+    "mscale_sha256": "a8644447eb3dcc06392b10e18033d6846984384de521cdc6f2f256f59351f14f",
+    "dpa_sha256": "827dab57d3123a14ffe4d3ab9bf87df4539842194f37b4e24417d35cad15a9e9",
+    "data_sha256": "8f6de945f03ed7c52996aac64a97bcb83cf265698508bf663b4371d18c66948b",
+    "torch": "2.5.1+cu118",
+    "device": "cuda:0"
+  }
+}

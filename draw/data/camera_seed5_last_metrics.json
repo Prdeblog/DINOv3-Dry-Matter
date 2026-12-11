@@ -1,0 +1,41 @@
+{
+  "model": "Proposed",
+  "source": "camera",
+  "seed": 5,
+  "epoch": 100,
+  "feature_layers": [
+    8,
+    16,
+    24
+  ],
+  "n_validation": 107,
+  "checkpoint_sha256": "166864c1b98066556eb36d476c3aed2977c7f7c37c512427134749a79e6a946b",
+  "manifest_sha256": "3ba7dcd60a830894c62a024ff0f166ffb8b80d1275764b95534d4348641046e5",
+  "prediction_sha256": "0ef99776b5e336d318cd8a963ecff0903d17dc9c565f854416b6b4c3078acf53",
+  "metrics": {
+    "grass": {
+      "mae_percent": 1.6159799098968506,
+      "rmse_percent": 2.501375675201416,
+      "r2": 0.9367176123603134,
+      "mape_percent": 1.941462978720665
+    },
+    "clover": {
+      "mae_percent": 1.0222901105880737,
+      "rmse_percent": 1.7364475727081299,
+      "r2": 0.958346424954365,
+      "mape_percent": 289.1998529434204
+    },
+    "weeds": {
+      "mae_percent": 1.424942135810852,
+      "rmse_percent": 2.3585329055786133,
+      "r2": 0.5795658038093937,
+      "mape_percent": 222.12591171264648
+    },
+    "mean": {
+      "mae_percent": 1.354404052098592,
+      "rmse_percent": 2.198785384496053,
+      "r2": 0.824876613708024,
+      "mape_percent": 171.08907587826252
+    }
+  }
+}

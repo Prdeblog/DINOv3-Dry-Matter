@@ -1,0 +1,63 @@
+{
+  "variant": "baseline",
+  "seed": 5,
+  "epochs": 100,
+  "attention_module": "None",
+  "use_mscale": false,
+  "feature_layers": [
+    8,
+    16,
+    24
+  ],
+  "trainable_params": 921988,
+  "best_epoch": 97,
+  "selection_train_mae": 0.9605482220649719,
+  "n_train": 418,
+  "n_val": 107,
+  "validation": {
+    "grass": {
+      "mae_percent": 1.7420583963394165,
+      "rmse_percent": 2.661954164505005,
+      "r2": 0.9283318583367786,
+      "mape_percent": 2.113243192434311
+    },
+    "clover": {
+      "mae_percent": 1.0514010190963745,
+      "rmse_percent": 1.8604063987731934,
+      "r2": 0.9521871587377038,
+      "mape_percent": 320.35627365112305
+    },
+    "weeds": {
+      "mae_percent": 1.4412509202957153,
+      "rmse_percent": 2.314316511154175,
+      "r2": 0.5951821349188948,
+      "mape_percent": 258.39076042175293
+    },
+    "mean": {
+      "mae_percent": 1.4115701119105022,
+      "rmse_percent": 2.2788923581441245,
+      "r2": 0.8252337173311256,
+      "mape_percent": 193.6200924217701
+    }
+  },
+  "provenance": {
+    "config_sha256": "ce7f73e43de1478c8211b963828c301509b153d4907db80adf14cc6de6e6d551",
+    "backbone_sha256": "dcb2e45127cccbf1601e5f42fef165eea275c8e5213197e8dcf3f48822718179",
+    "train_csv_sha256": "1b2643e0b8e28b06d38c30f2526a20c3b7b35d4fdb24007705fa00b2deb41331",
+    "val_csv_sha256": "3ba7dcd60a830894c62a024ff0f166ffb8b80d1275764b95534d4348641046e5",
+    "runner_sha256": "dd004be5fcd861430339d53dc7eec2339603b8bcaf5a234fddf02f92879bb90b",
+    "model_sha256": "5528298ac88820d38c47944eeb70e64c792fc7fd726c5df7b5a4a7bd98aec299",
+    "attention_model_sha256": "ac927509e2a3f3adef43a100aae7a30faa00d206860cbc59ce5af5c26240213a",
+    "dpa_sha256": "827dab57d3123a14ffe4d3ab9bf87df4539842194f37b4e24417d35cad15a9e9",
+    "cbam_sha256": "6a2115f71541c77ab09c666e4cf32ab9928520f9c2bba9c1ceab8edc8fdd8ac5",
+    "dataset_sha256": "8f6de945f03ed7c52996aac64a97bcb83cf265698508bf663b4371d18c66948b",
+    "helper_sha256": "fbf8a5204e766458cb0ba1e16c33e041f3f307530588394c344b57ea7205f2a9",
+    "epochs": 100,
+    "python": "3.10.20",
+    "torch": "2.5.1+cu118",
+    "torchvision": "0.20.1+cu118",
+    "transformers": "4.56.0",
+    "numpy": "1.26.4",
+    "device": "NVIDIA GeForce RTX 4090"
+  }
+}

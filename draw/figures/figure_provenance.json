@@ -1,0 +1,19 @@
+{
+  "model": "Proposed",
+  "seed": 5,
+  "checkpoint": "last_biomass.pt",
+  "epoch": 100,
+  "feature_layers": [
+    8,
+    16,
+    24
+  ],
+  "n_validation": 107,
+  "checkpoint_sha256": "166864c1b98066556eb36d476c3aed2977c7f7c37c512427134749a79e6a946b",
+  "validation_manifest_sha256": "3ba7dcd60a830894c62a024ff0f166ffb8b80d1275764b95534d4348641046e5",
+  "prediction_sha256": "0ef99776b5e336d318cd8a963ecff0903d17dc9c565f854416b6b4c3078acf53",
+  "figure_5_selection": "12 smallest per-image mean absolute errors, ascending",
+  "figure_7_error_bars": "standard error of mean predictions within 6 observed-value quantile groups",
+  "figure_8_markers": "mean signed residual and 90th percentile absolute error",
+  "figure_9": "Pearson correlation across all complete validation samples"
+}

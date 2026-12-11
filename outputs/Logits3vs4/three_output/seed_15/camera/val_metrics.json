@@ -1,0 +1,41 @@
+{
+  "model": "three_output",
+  "seed": 15,
+  "source": "camera",
+  "epoch": 100,
+  "image_size": 512,
+  "feature_layers": [
+    8,
+    16,
+    24
+  ],
+  "n_validation": 107,
+  "validation_manifest": "C:\\Users\\Peng\\Desktop\\mdpi牧草\\mdpi (2)\\program\\data\\camera\\val.csv",
+  "validation_manifest_sha256": "3ba7dcd60a830894c62a024ff0f166ffb8b80d1275764b95534d4348641046e5",
+  "metrics": {
+    "grass": {
+      "mae_percent": 1.715182900428772,
+      "rmse_percent": 2.6013660430908203,
+      "r2": 0.9315571667648683,
+      "mape_percent": 2.0760929211974144
+    },
+    "clover": {
+      "mae_percent": 1.0960770845413208,
+      "rmse_percent": 1.883615493774414,
+      "r2": 0.9509867552041166,
+      "mape_percent": 315.80724716186523
+    },
+    "weeds": {
+      "mae_percent": 1.485031247138977,
+      "rmse_percent": 2.3689231872558594,
+      "r2": 0.575853288545831,
+      "mape_percent": 239.68656063079834
+    },
+    "mean": {
+      "mae_percent": 1.43209707736969,
+      "rmse_percent": 2.2846349080403647,
+      "r2": 0.819465736838272,
+      "mape_percent": 185.856633571287
+    }
+  }
+}
